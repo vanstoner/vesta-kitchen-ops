@@ -1,0 +1,39 @@
+import google.generativeai as genai
+import json
+from PIL import Image
+
+# Setup your API Key from https://aistudio.google.com/
+import os
+genai.configure(api_key=os.environ.get("GOOGLE_API_KEY"))
+
+class VestaEngine:
+    def __init__(self):
+        self.model = genai.GenerativeModel('gemini-flash-latest')
+
+    def process_receipt(self, image_file):
+        """Requirement 4/5: Converts receipt images to structured inventory data."""
+        img = Image.open(image_file)
+        prompt = """
+        Extract all items from this grocery receipt. 
+        Return ONLY a JSON list of objects with these keys: 
+        'item_name', 'price', 'quantity'. 
+        Round the price to the nearest £1 if possible, but keep exact for the inventory.
+        """
+        response = self.model.generate_content([prompt, img])
+        # Clean the response string to ensure it's valid JSON
+        clean_json = response.text.replace('```json', '').replace('```', '').strip()
+        return json.loads(clean_json)
+
+    def verify_recipe(self, recipe_text, personas):
+        """Requirement 2: Sanity checks recipes against family needs."""
+        prompt = f"""
+        Analyze this recipe for a family of 6.
+        Personas: {personas}
+        1. List ingredients and quantities.
+        2. Is it safe for 'Mom' (Low FODMAP)? 
+        3. Is it enough protein for the 19yo? 
+        4. What is the estimated total cost?
+        Recipe: {recipe_text}
+        """
+        response = self.model.generate_content(prompt)
+        return response.text

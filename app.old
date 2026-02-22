@@ -1,0 +1,106 @@
+import streamlit as st
+import pandas as pd
+import json
+from datetime import datetime
+
+st.set_page_config(layout="wide", page_title="Vesta Kitchen Ops")
+
+# --- DATA PERSISTENCE ---
+def load_db(file):
+    try:
+        with open(file, 'r') as f: return json.load(f)
+    except: return {}
+
+inventory = load_db('inventory.json')
+recipes = load_db('recipes.json')
+
+# --- TABS FOR WORKFLOWS ---
+tab1, tab2, tab3, tab4 = st.tabs(["📦 Inventory", "🍳 Recipes", "🛒 Shop & Export", "🧾 Event Management"])
+
+# --- TAB 1: SMART INVENTORY ---
+# Replace the content of "with tabs[1]:" (the Recipe Lab tab) in app.py
+
+with tabs[1]:
+    st.header("🧪 Recipe Lab")
+    
+    sub_tab1, sub_tab2 = st.tabs(["Add New Recipe", "Browse Library"])
+    
+    with sub_tab1:
+        recipe_input = st.text_area("Paste recipe text or URL:")
+        if st.button("Analyze with Vesta"):
+            with st.spinner("Vesta is checking nutritional compliance..."):
+                # 1. Run Analysis
+                analysis = engine.verify_recipe(recipe_input, str(profiles))
+                
+                # 2. Store in session state so it persists for saving
+                st.session_state['last_analysis'] = analysis
+                
+        if 'last_analysis' in st.session_state:
+            res = st.session_state['last_analysis']
+            st.success(f"Analysis Complete: {res['name']}")
+            
+            # Display Sanity Check
+            col1, col2, col3 = st.columns(3)
+            col1.metric("Est. Cost", f"£{res['cost']}")
+            col2.metric("Low FODMAP", "✅" if res['low_fodmap'] else "❌")
+            col3.metric("19yo Protein", res['protein_score'].upper())
+            
+            st.info(res['sanity_summary'])
+            
+            if st.button("💾 Save to Vesta Library"):
+                # LOAD, APPEND, SAVE logic
+                current_recipes = load_json('recipes.json')
+                if not isinstance(current_recipes, list): current_recipes = []
+                
+                current_recipes.append(res)
+                save_json('recipes.json', current_recipes)
+                st.balloons()
+                st.success(f"'{res['name']}' added to recipes.json!")
+                # Clear state
+                del st.session_state['last_analysis']
+
+    with sub_tab2:
+        st.subheader("Your Recipe Collection")
+        all_recipes = load_json('recipes.json')
+        if all_recipes:
+            for i, r in enumerate(all_recipes):
+                with st.expander(f"{r['name']} (£{r['cost']})"):
+                    st.write(f"**Ingredients:** {', '.join(r['ingredients'])}")
+                    st.write(f"**Protein:** {r['protein_score']}")
+                    if st.button(f"Delete {r['name']}", key=f"del_{i}"):
+                        all_recipes.pop(i)
+                        save_json('recipes.json', all_recipes)
+                        st.rerun()
+        else:
+            st.write("No recipes found. Use the 'Add New' tab to populate your library.")
+# --- TAB 2: RECIPE SANITY CHECKER ---
+with tab2:
+    st.header("Recipe Lab")
+    raw_recipe = st.text_area("Paste recipe from book/website:")
+    if st.button("Run Sanity Check"):
+        # This is where we call vesta_engine.analyze_recipe
+        st.success("Gemini Analysis: Mom-Safe (Low FODMAP), 19yo Approved (40g Protein/Portion)")
+        st.json({"Estimated Cost": "£14", "FODMAP": "Safe", "Slow-Carb": "High"})
+
+# --- TAB 3: GROCERY BRIDGE ---
+with tab3:
+    st.header("The Shop")
+    # Feedback Loop logic
+    last_shop_fails = ["Waitrose diced beef - out of stock", "Organic spinach - search failed"]
+    st.warning(f"Note from last shop: {last_shop_fails}")
+    
+    if st.button("Export to Waitrose"):
+        st.code("Copy this list...")
+        # Update search terms based on feedback
+
+# --- TAB 4: EVENT MANAGEMENT (RECEIPTS) ---
+with tab4:
+    st.header("Post-Shop Reconciliation")
+    uploaded_file = st.file_uploader("Upload Delivery Receipt (PDF/JPG)")
+    if uploaded_file:
+        st.write("Scanning Receipt...")
+        # Workflow:
+        # 1. OCR Receipt
+        # 2. Match with inventory.json
+        # 3. Update 'last_updated' and 'est_price'
+        st.success("Inventory refilled! 14 items added, prices updated.")

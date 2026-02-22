@@ -1,0 +1,178 @@
+{
+    "Milk": {
+        "qty": 0.0,
+        "unit": "pints",
+        "category": "Perishable",
+        "est_price": 2
+    },
+    "Spinach": {
+        "qty": 0.0,
+        "unit": "bag",
+        "category": "Perishable",
+        "est_price": 1
+    },
+    "Brown Rice": {
+        "qty": 5,
+        "unit": "kg",
+        "category": "Staple",
+        "est_price": 4
+    },
+    "Quinoa": {
+        "qty": 1,
+        "unit": "kg",
+        "category": "Staple",
+        "est_price": 3
+    },
+    "M&S Iceberg Lettuce Washed & Ready to Eat 240g": {
+        "qty": 1,
+        "unit": "units",
+        "category": "Perishable",
+        "est_price": 1.05,
+        "search_term": "M&S Iceberg Lettuce Washed & Ready to Eat 240g",
+        "min_stock": 0
+    },
+    "M&S Oakham Gold Diced Chicken Breast 350g": {
+        "qty": 1,
+        "unit": "units",
+        "category": "Perishable",
+        "est_price": 3.33,
+        "search_term": "M&S Oakham Gold Diced Chicken Breast 350g",
+        "min_stock": 0
+    },
+    "Ocado Organic Carrots 750g": {
+        "qty": 1,
+        "unit": "units",
+        "category": "Perishable",
+        "est_price": 1.35,
+        "search_term": "Ocado Organic Carrots 750g",
+        "min_stock": 0
+    },
+    "M&S Select Farms British Beef Mince 5% Fat 500g": {
+        "qty": 2,
+        "unit": "units",
+        "category": "Perishable",
+        "est_price": 10.4,
+        "search_term": "M&S Select Farms British Beef Mince 5% Fat 500g",
+        "min_stock": 0
+    },
+    "Wholegood Seasonal Organic Apples 4 per pack": {
+        "qty": 1,
+        "unit": "units",
+        "category": "Perishable",
+        "est_price": 1.62,
+        "search_term": "Wholegood Seasonal Organic Apples 4 per pack",
+        "min_stock": 0
+    },
+    "M&S Oakham Gold Chicken Breast Fillets 1kg": {
+        "qty": 1,
+        "unit": "units",
+        "category": "Perishable",
+        "est_price": 11.0,
+        "search_term": "M&S Oakham Gold Chicken Breast Fillets 1kg",
+        "min_stock": 0
+    },
+    "M&S BBQ Chicken Breast Slices 160g": {
+        "qty": 1,
+        "unit": "units",
+        "category": "Perishable",
+        "est_price": 3.75,
+        "search_term": "M&S BBQ Chicken Breast Slices 160g",
+        "min_stock": 0
+    },
+    "Ocado Mixed Peppers 4 per pack": {
+        "qty": 1,
+        "unit": "units",
+        "category": "Perishable",
+        "est_price": 2.8,
+        "search_term": "Ocado Mixed Peppers 4 per pack",
+        "min_stock": 0
+    },
+    "Finnebrogue Naked 12 Chipolatas 340g": {
+        "qty": 2,
+        "unit": "units",
+        "category": "Perishable",
+        "est_price": 6.0,
+        "search_term": "Finnebrogue Naked 12 Chipolatas 340g",
+        "min_stock": 0
+    },
+    "M&S Select Farms British Chicken Munchies 300g": {
+        "qty": 1,
+        "unit": "units",
+        "category": "Perishable",
+        "est_price": 3.6,
+        "search_term": "M&S Select Farms British Chicken Munchies 300g",
+        "min_stock": 0
+    },
+    "Activia Strawberry Vanilla Peach Passion Berries Yoghurt 8 x 115g": {
+        "qty": 1,
+        "unit": "units",
+        "category": "Perishable",
+        "est_price": 3.25,
+        "search_term": "Activia Strawberry Vanilla Peach Passion Berries Yoghurt 8 x 115g",
+        "min_stock": 0
+    },
+    "Innocent Kids Strawberries Raspberries & Apple Smoothies 4 x 150ml*": {
+        "qty": 1,
+        "unit": "units",
+        "category": "Perishable",
+        "est_price": 2.0,
+        "search_term": "Innocent Kids Strawberries Raspberries & Apple Smoothies 4 x 150ml*",
+        "min_stock": 0
+    },
+    "Innocent Pure Orange Juice Smooth 900ml*": {
+        "qty": 1,
+        "unit": "units",
+        "category": "Perishable",
+        "est_price": 2.0,
+        "search_term": "Innocent Pure Orange Juice Smooth 900ml*",
+        "min_stock": 0
+    },
+    "M&S British Mature Cheddar 350g": {
+        "qty": 1,
+        "unit": "units",
+        "category": "Perishable",
+        "est_price": 2.8,
+        "search_term": "M&S British Mature Cheddar 350g",
+        "min_stock": 0
+    },
+    "M&S Chocolate Flavoured Milk 750ml": {
+        "qty": 1,
+        "unit": "units",
+        "category": "Perishable",
+        "est_price": 1.5,
+        "search_term": "M&S Chocolate Flavoured Milk 750ml",
+        "min_stock": 0
+    },
+    "M&S Organic Semi-Skimmed Milk 4 Pints 2.272L": {
+        "qty": 1,
+        "unit": "units",
+        "category": "Perishable",
+        "est_price": 2.5,
+        "search_term": "M&S Organic Semi-Skimmed Milk 4 Pints 2.272L",
+        "min_stock": 0
+    },
+    "Oatly Oat Drink Barista Chilled 1L": {
+        "qty": 3,
+        "unit": "units",
+        "category": "Perishable",
+        "est_price": 5.1,
+        "search_term": "Oatly Oat Drink Barista Chilled 1L",
+        "min_stock": 0
+    },
+    "Oatly Oat Drink Semi Chilled 1L": {
+        "qty": 3,
+        "unit": "units",
+        "category": "Perishable",
+        "est_price": 6.6,
+        "search_term": "Oatly Oat Drink Semi Chilled 1L",
+        "min_stock": 0
+    },
+    "Ocado British Unsalted Butter 250g": {
+        "qty": 1,
+        "unit": "units",
+        "category": "Perishable",
+        "est_price": 2.0,
+        "search_term": "Ocado British Unsalted Butter 250g",
+        "min_stock": 0
+    }
+}

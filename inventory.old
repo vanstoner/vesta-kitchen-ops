@@ -1,0 +1,6 @@
+{
+    "Milk": {"qty": 2, "unit": "pints"},
+    "Eggs": {"qty": 6, "unit": "count"},
+    "Brown Rice": {"qty": 1.5, "unit": "kg"},
+    "Spinach": {"qty": 0, "unit": "g"}
+}

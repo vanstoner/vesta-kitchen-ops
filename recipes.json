@@ -1,0 +1,83 @@
+[
+    {
+        "name": "Deconstructed Beef Tacos",
+        "cost": 22.0,
+        "low_fodmap": true,
+        "tags": [
+            "Kids-Favorite",
+            "High-Protein"
+        ],
+        "ingredients": [
+            "1kg Beef Mince",
+            "Corn Tortillas",
+            "Iceberg Lettuce",
+            "Cheddar",
+            "Limes"
+        ],
+        "instructions": {
+            "Main": "Brown the beef with salt and pepper only.",
+            "Mom": "Use corn tortillas. Keep toppings (onion/garlic) separate.",
+            "19yo": "Add black beans for extra protein/slow carbs.",
+            "Dad": "Serve as a taco salad (no tortilla) to save calories."
+        }
+    },
+    {
+        "name": "Lemon & Herb Chicken",
+        "cost": 18.5,
+        "low_fodmap": true,
+        "tags": [
+            "Slow-Carb",
+            "Sunday-Roast"
+        ],
+        "ingredients": [
+            "2x Whole Chickens",
+            "Carrots",
+            "New Potatoes",
+            "Fresh Rosemary",
+            "Lemons"
+        ],
+        "instructions": {
+            "Main": "Roast chickens with lemon and rosemary.",
+            "Mom": "Ensure no garlic is used in the rub.",
+            "19yo": "Serve with double portion of new potatoes.",
+            "Dad": "Eat skinless breast meat with extra carrots."
+        }
+    },
+    {
+        "name": "Five-Spice Chicken & Squash Coconut Noodle Soup",
+        "ingredients": [
+            "4 higher-welfare chicken thighs, skin off, bone out",
+            "1 heaped teaspoon Chinese five-spice powder",
+            "1 tablespoon runny honey",
+            "1 tablespoon sesame seeds",
+            "2 fresh red chillies",
+            "1 organic chicken or vegetable stock cube",
+            "1 butternut squash",
+            "2 cloves of garlic",
+            "5cm piece of ginger",
+            "1 teaspoon ground turmeric",
+            "1/2 a bunch of spring onions",
+            "1 heaped teaspoon peanut butter",
+            "4 dried lime leaves",
+            "1/2 a bunch of fresh coriander",
+            "1 tablespoon sesame oil",
+            "1 tablespoon low-salt soy sauce",
+            "1 tablespoon fish sauce",
+            "300g medium rice noodles",
+            "2 bunches of asparagus (600g)",
+            "1 x 400g tin of light coconut milk",
+            "3 limes"
+        ],
+        "cost": 28,
+        "low_fodmap": false,
+        "protein_score": "Low",
+        "sanity_summary": "This recipe is highly problematic for this specific family. It contains several high-FODMAP triggers (garlic, onion, honey, large amounts of squash). Furthermore, 4 chicken thighs for 6 people provides less than one thigh per person, which fails the high-protein requirement for the 19yo. The rice noodles are 'fast' carbs rather than 'slow' carbs.",
+        "instructions": {
+            "Main": "Coat chicken in five-spice and honey, roast until cooked and slice. Blend or finely chop squash, garlic, ginger, and turmeric; saut\u00e9 in sesame oil. Add stock, coconut milk, peanut butter, and lime leaves to create a broth. Simmer noodles and asparagus in the broth. Top with sliced chicken, sesame seeds, and coriander.",
+            "Mom": "Prepare a separate portion of broth without garlic and the white parts of spring onions. Replace honey with maple syrup for the chicken. Limit butternut squash serving to 1/2 cup to remain Low-FODMAP. Ensure the stock cube is onion/garlic-free.",
+            "19yo": "Add at least 2 additional chicken thighs to this portion to meet protein goals. Serve with a smaller portion of rice noodles and supplement with a side of edamame or chickpeas for slower-burning carbohydrates.",
+            "Dad": "Increase the serving of asparagus and squash significantly to provide volume. Limit the rice noodle portion to 50g to maintain the calorie deficit while keeping the meal filling.",
+            "Kids": "Remove all red chillies from the main pot and serve as a garnish for adults only. Ensure the peanut butter is fully whisked into the broth to prevent 'clumpy' textures. Keep coriander on the side."
+        }
+    }
+]
